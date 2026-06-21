@@ -1,0 +1,4 @@
+/* Minimal global resets — Tailwind handles the rest */
+body {
+  margin: 0;
+}
